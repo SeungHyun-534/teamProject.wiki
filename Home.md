@@ -1,1 +1,5 @@
-Welcome to the teamProject wiki!
+
+OSS mini project
+
+주제 : 성적관리 프로그램
+
