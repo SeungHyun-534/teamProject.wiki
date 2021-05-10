@@ -1,10 +1,10 @@
 # CRUD
 학생들의 성적을 입력 받고 관리할 수 있도록 만든 함수이다.
    
-[Create](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/_edit#create)   
-[Read](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/_edit#read)   
-[Update](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/_edit#update)   
-[Delete](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/_edit#delete)   
+[Create](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/#create)   
+[Read](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/#read)   
+[Update](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/#update)   
+[Delete](https://github.com/SeungHyun-534/teamProject/wiki/CRUD/#delete)   
 
 ## Create 
 <details> 
