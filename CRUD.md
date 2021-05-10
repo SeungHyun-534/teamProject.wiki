@@ -28,5 +28,5 @@ int Create(int gradeCut[],Stu* arr[],int index){
 ```
 </details>
 
-학생의 이름, 학번, 중간고사 성적, 기말고사 성적, 과제점수를 입력받아 구조체에 저장할 수 있도록 만들었다. 실행 결과는 다음과 같다.
+학생의 이름, 학번, 중간고사 성적, 기말고사 성적, 과제점수를 입력받아 구조체에 저장할 수 있도록 만들었다. 실행 결과는 다음과 같다.   
 ![Create](https://github.com/SeungHyun-534/teamProject/blob/master/screenshots/create.PNG?raw=true)
