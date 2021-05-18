@@ -10,4 +10,4 @@
 - [Grade](https://github.com/SeungHyun-534/teamProject/wiki/Grade)
 - [Graph](https://github.com/SeungHyun-534/teamProject/wiki/Graph)
 - [Search](https://github.com/SeungHyun-534/teamProject/wiki/Search)
-- [File io](https://github.com/SeungHyun-534/teamProject/wiki/File io)
+- [File_io](https://github.com/SeungHyun-534/teamProject/wiki/Fileio)
