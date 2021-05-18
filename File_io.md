@@ -2,8 +2,8 @@
 
 프로그램을 통해 얻은 데이터 텍스트의 형태로 저장하고 불러올 수 있는 기능이다.
    
-save   
-load
+[save](https://github.com/SeungHyun-534/teamProject/wiki/File_io#save)   
+[load](https://github.com/SeungHyun-534/teamProject/wiki/File_io#load)
 
 ## save
 
