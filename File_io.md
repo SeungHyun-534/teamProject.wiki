@@ -24,4 +24,4 @@ void save(Stu* arr[], int count){
 ```
 </details>
 
-파일을 존재
+
