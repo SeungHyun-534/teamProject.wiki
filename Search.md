@@ -1,6 +1,11 @@
 # Search
 
-원하는 데이터를 검색하여 출력할 수 있는 기능이다. 총 4가지의 검색 방법이 존재하며 이름, 학번, 최종 성적, Grade를 이용할 수 있다.
+원하는 데이터를 검색하여 출력할 수 있는 기능이다. 총 4가지의 검색 방법이 존재하며 이름, 학번, 최종 성적, Grade를 이용할 수 있다.   
+   
+[searchName](https://github.com/SeungHyun-534/teamProject/wiki/Search#searchname)   
+[searchId](https://github.com/SeungHyun-534/teamProject/wiki/Search#searchid)   
+[searchTotal](https://github.com/SeungHyun-534/teamProject/wiki/Search#searchtotal)   
+[searchGrade](https://github.com/SeungHyun-534/teamProject/wiki/Search#searchgrade)
 
 ## searchName
 
